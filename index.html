@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Blog cá nhân của Admin Thành (TThanh2412) — chia sẻ thông tin, kiến thức, kinh nghiệm và ghi chép cá nhân.">
+  <title>Trang chủ — Admin Thành (TThanh2412)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    (function () {
+      var saved = localStorage.getItem("tthanh_theme");
+      var preferred = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", saved || preferred);
+    })();
+  </script>
+</head>
+<body data-page="home">
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <div class="container">
+      <section class="hero" aria-label="Giới thiệu ngắn">
+        <span class="hero-badge">Personal Blog · TThanh2412</span>
+        <h1>Xin chào, mình là Admin Thành</h1>
+        <p id="hero-tagline">
+          Góc nhỏ chia sẻ kiến thức, kinh nghiệm công nghệ và những ghi chép cá nhân.
+        </p>
+        <div class="hero-actions">
+          <a href="categories.html" class="btn btn-primary">Khám phá bài viết</a>
+          <a href="about.html" class="btn btn-secondary">Về Admin Thành</a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="featured-heading">
+        <div class="section-header">
+          <h2 class="section-title" id="featured-heading">Bài viết nổi bật</h2>
+          <a href="categories.html" class="section-link">Xem tất cả &rarr;</a>
+        </div>
+        <div class="posts-grid" id="featured-posts"></div>
+      </section>
+
+      <section class="section" aria-labelledby="latest-heading">
+        <div class="section-header">
+          <h2 class="section-title" id="latest-heading">Bài viết mới nhất</h2>
+        </div>
+
+        <div class="toolbar">
+          <div class="search-box">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input type="search" id="home-search" class="search-input" placeholder="Tìm kiếm bài viết theo tiêu đề, nội dung..." aria-label="Tìm kiếm bài viết">
+          </div>
+          <div class="filter-pills" id="home-category-filters" role="group" aria-label="Lọc theo danh mục"></div>
+        </div>
+
+        <div class="posts-grid" id="latest-posts"></div>
+      </section>
+
+      <section class="section" aria-labelledby="categories-heading">
+        <div class="section-header">
+          <h2 class="section-title" id="categories-heading">Danh mục nội dung</h2>
+          <a href="categories.html" class="section-link">Trang danh mục &rarr;</a>
+        </div>
+        <div class="categories-grid" id="home-categories"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="data/posts.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
