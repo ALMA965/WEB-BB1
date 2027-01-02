@@ -73,7 +73,7 @@
     header.innerHTML = `
       <div class="container header-inner">
         <a href="index.html" class="brand" aria-label="${escapeHtml(SITE_CONFIG.titleSuffix)}">
-          <span class="brand-mark" aria-hidden="true">TT</span>
+          <img src="assets/images/logo.jpg" alt="Logo ${escapeHtml(SITE_CONFIG.brandName)}" class="brand-logo">
           <span>
             ${escapeHtml(SITE_CONFIG.brandName)}
             <span class="brand-handle">(${escapeHtml(SITE_CONFIG.handle)})</span>

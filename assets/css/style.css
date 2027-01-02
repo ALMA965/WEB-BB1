@@ -125,18 +125,28 @@ input:focus-visible {
   color: var(--text);
 }
 
-.brand-mark {
+.brand-mark,
+.brand-logo {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 36px;
-  height: 36px;
+  width: 40px;
+  height: 40px;
   border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.brand-mark {
   background-color: var(--accent);
   color: #ffffff;
   font-weight: 700;
   font-size: 0.95rem;
-  flex-shrink: 0;
+}
+
+.brand-logo {
+  object-fit: cover;
+  background-color: #ffffff;
+  border: 1px solid var(--border);
 }
 
 [data-theme="dark"] .brand-mark {
